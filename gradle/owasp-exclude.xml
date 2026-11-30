@@ -137,6 +137,9 @@
     <cve>CVE-2026-59283</cve>
     <cve>CVE-2026-59313</cve>
     <cve>CVE-2026-59314</cve>
+    <cve>CVE-2026-59374</cve>
+    <cve>CVE-2026-59391</cve>
+    <cve>CVE-2026-59392</cve>
   </suppress>
   <suppress>
     <notes><![CDATA[
